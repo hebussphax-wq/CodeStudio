@@ -30,6 +30,8 @@ class Engine {
 }
 
 function activate(context){
+ if(vscode.workspace.isTrusted && vscode.env && !vscode.env.remoteName)
+   require('./chatindex.cjs').anmelden(vscode,context,'codestudio.chatindex');
  const output=vscode.window.createOutputChannel('CodeStudio');
  const changed=new vscode.EventEmitter(),documents=new Map();
  let engine=null,folder=null,proposal=null,busy=false,activeRun=null,status='Projekt öffnen und Aufgabe beschreiben';

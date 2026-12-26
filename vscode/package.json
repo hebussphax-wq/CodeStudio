@@ -42,6 +42,7 @@
       ]
     },
     "commands": [
+      {"command":"codestudio.chatindex","title":"CodeStudio: Lokalen Chatindex prüfen"},
       {
         "command": "codestudio.inspect",
         "title": "CodeStudio: Projekt und Editorkontext prüfen"
